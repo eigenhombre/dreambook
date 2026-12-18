@@ -8,6 +8,6 @@ docker run -t dreambook bb test
 docker run -t dreambook ./dreambook \
       -d example/dreams.org \
       -i example/intro.org \
-      -c example/collophon.org \
+      -c example/colophon.org \
       -j example/cover.png
 docker run -t dreambook ./dreambook --words -d example/dreams.org

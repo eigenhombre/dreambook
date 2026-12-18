@@ -117,14 +117,14 @@ these give day most us"
        org/strip-frontmatter
        org/raw-sections-before-date))
 
-(defn epub [{:keys [coverfile dreamsfile introfile collophonfile] :as opts}]
+(defn epub [{:keys [coverfile dreamsfile introfile colophonfile] :as opts}]
   (let [raw-dreams (slurp dreamsfile)
         parsed-dreams (m/parse-dreams raw-dreams)
         starting-md (->> introfile
                          slurp
                          org/strip-frontmatter
                          org->md)
-        ending-md (->> collophonfile
+        ending-md (->> colophonfile
                        slurp
                        org/strip-frontmatter
                        org->md)]

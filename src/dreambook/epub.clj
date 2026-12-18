@@ -193,7 +193,7 @@
        (re-seq #"(?ms)^\# ([^\n]+)\n(.*)(?!^\#)")
        (map rest)))
 
-(defn- make-chapters [frontmatter dreams collophon]
+(defn- make-chapters [frontmatter dreams colophon]
   (let [dates (m/dream-dates dreams)
         year-months (d/year-months dates)]
     (concat (md-as-chapters frontmatter)
@@ -206,7 +206,7 @@
                              (format "<h3>%s</h3>\n%s"
                                      (d/format-date-for-section date)
                                      body)))]))
-            (md-as-chapters collophon))))
+            (md-as-chapters colophon))))
 
 (defn mk-epub [{:keys [parsed-dreams
                        starting-md

@@ -1,0 +1,23 @@
+#+TITLE: Lorem Ipsum Dreams
+#+AUTHOR: A. Dreamer
+#+DATE:
+#+LATEX_CLASS: memoir
+# Not num:nil, which drops chapters from the contents and page headers:
+#+LATEX_HEADER: \setsecnumdepth{part}
+# Page size (height, width), then inner/outer and top/bottom margins:
+#+LATEX_HEADER: \setstocksize{8.26in}{5.83in}
+#+LATEX_HEADER: \settrimmedsize{\stockheight}{\stockwidth}{*}
+#+LATEX_HEADER: \settrims{0pt}{0pt}
+#+LATEX_HEADER: \setlrmarginsandblock{0.75in}{0.55in}{*}
+#+LATEX_HEADER: \setulmarginsandblock{0.8in}{0.75in}{*}
+#+LATEX_HEADER: \setheadfoot{\baselineskip}{0.35in}
+#+LATEX_HEADER: \checkandfixthelayout
+#+LATEX_HEADER: \hypersetup{hidelinks}
+# End on an even page:
+#+LATEX_HEADER: \AtEndDocument{\clearpage\ifodd\value{page}\else\null\thispagestyle{empty}\clearpage\fi}
+#+OPTIONS: toc:0 ^:nil
+
+# Line 1 of each file is its own #+TITLE:, which would be added to ours:
+#+INCLUDE: "lorem/intro.org" :lines "2-"
+#+INCLUDE: "lorem/dreams.org" :lines "2-"
+#+INCLUDE: "lorem/colophon.org" :lines "2-"

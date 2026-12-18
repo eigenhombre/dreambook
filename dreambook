@@ -14,9 +14,9 @@
           :introfile {:alias :i
                       :default (str (default-org-dir) "/dreams-intro.org")
                       :doc "Path to the dreams-intro.org file"}
-          :collophonfile {:alias :c
-                          :default (str (default-org-dir) "/dreams-collophon.org")
-                          :doc "Path to the dreams-collophon.org file"}
+          :colophonfile {:alias :c
+                         :default (str (default-org-dir) "/dreams-colophon.org")
+                         :doc "Path to the dreams-colophon.org file"}
           :coverfile {:alias :j
                       :default (str (default-org-dir) "/dreams-cover.png")
                       :doc "Path to the dreams-cover.png file"}

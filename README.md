@@ -64,12 +64,12 @@ Then, open `dreams.epub` in your favorite ebook reader.
 
 The default input file is `$HOME/org/dreams.org`; an optional introduction
 file `$HOME/org/dreams-intro.org` can be used to set up frontmatter to the book
-and `$HOME/org/dreams-collophon.org` can be used to set up any concluding content.
+and `$HOME/org/dreams-colophon.org` can be used to set up any concluding content.
 These file locations are configurable:
 
     ./dreambook -d /path/to/dreams.org \
                 -i /path/to/dreams-intro.org \
-                -c /path/to/dreams-collophon.org \
+                -c /path/to/dreams-colophon.org \
                 -j /path/to/dreams-cover.png
 
 See also `docker-smoketest` for a working example used in the CI build.
@@ -77,12 +77,12 @@ See also `docker-smoketest` for a working example used in the CI build.
 ### Options
 
 ```
-  -d, --dreamsfile    $HOME/org/dreams.org
-  -i, --introfile     $HOME/org/dreams-intro.org
-  -c, --collophonfile $HOME/org/dreams-collophon.org
-  -j, --coverfile     $HOME/org/dreams-cover.png
-  -a, --author        $USER
-  -t, --title         eBook of Dreams
+  -d, --dreamsfile   $HOME/org/dreams.org
+  -i, --introfile    $HOME/org/dreams-intro.org
+  -c, --colophonfile $HOME/org/dreams-colophon.org
+  -j, --coverfile    $HOME/org/dreams-cover.png
+  -a, --author       $USER
+  -t, --title        eBook of Dreams
   -w, --words
   -h, --help
 ```
@@ -126,7 +126,7 @@ Or, on the supplied example,
 ```
 $ ./dreambook -d example/dreams.org \
               -i example/intro.org \
-              -c example/collophon.org \
+              -c example/colophon.org \
               -j example/cover.png
 
 EPUB 'dreams.epub' generated successfully.

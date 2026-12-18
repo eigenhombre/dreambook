@@ -1,5 +1,8 @@
 *.epub
 .nrepl-port
 META-INF
+doc/
 epub
 mimetype
+print/build/
+print/lorem/
